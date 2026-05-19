@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Short Circle Cricket Tournament | Jhiliminda</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Card Container */
+        .tournament-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            padding: 40px 30px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+
+        /* Badge */
+        .badge {
+            background-color: #ffcc00;
+            color: #111;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: #ffcc00;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+
+        p {
+            color: #e0e0e0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Requirements List */
+        .info-list {
+            text-align: left;
+            background: rgba(0, 0, 0, 0.15);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            list-style: none;
+        }
+
+        .info-list li {
+            margin: 8px 0;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .info-list li::before {
+            content: "✓";
+            color: #ffcc00;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Button Styling */
+        .register-btn {
+            display: inline-block;
+            width: 100%;
+            background-color: #ffcc00;
+            color: #111;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            padding: 15px 30px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 204, 0, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .register-btn:hover {
+            background-color: #ffe066;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 204, 0, 0.6);
+        }
+
+        .register-btn:active {
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tournament-card">
+        <span class="badge">Official Registration</span>
+        
+        <h1>Short Circle Cricket Tournament</h1>
+        <h2>Jhiliminda</h2>
+        
+        <p>Gear up for the ultimate cricket showdown! Ready your squad or join as an individual. Tap the button below to secure your spot via our official Google Form.</p>
+        <b style="color: #111;">Remind the player if they sold in auction they have to paid required amount set by official</b>
+        
+        <ul class="info-list">
+            <strong>Required Details for Registration:</strong>
+            <li>Full Name</li>
+            <li>Age</li>
+            <li>Mobile Number</li>
+        </ul>
+
+        <!-- REPLACE THE URL INSIDE href WITH YOUR ACTUAL GOOGLE FORM LINK -->
+      <a href="https://forms.gle/JWeiNmh5iNbJ1xd16" target="_blank" class="register-btn">Register Now</a>
+    </div>
+
+</body>
+</html>
